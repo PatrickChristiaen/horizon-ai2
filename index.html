@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html lang="nl">
-
+ 
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-
+ 
 <title>Horizon AI² - Patrick Christiaen</title>
-
+ 
 <style>
-
+ 
 * {
     box-sizing: border-box;
 }
-
+ 
 body {
     margin: 0;
     padding: 0;
@@ -22,13 +22,32 @@ body {
     font-family: Georgia, serif;
     line-height: 1.8;
 }
-
+ 
 .container {
     max-width: 1000px;
     margin: 0 auto;
-    padding: 50px 25px 70px;
+    padding: 40px 25px 70px;
 }
-
+ 
+/* Boekcover */
+ 
+.book-cover {
+    text-align: center;
+    margin-bottom: 40px;
+}
+ 
+.book-cover img {
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.5);
+}
+ 
+/* Ondertitel */
+ 
 .subtitle {
     text-align: center;
     color: #f4f6fa;
@@ -36,23 +55,27 @@ body {
     font-style: italic;
     margin-bottom: 45px;
 }
-
+ 
+/* Introductietekst */
+ 
 .intro {
     max-width: 850px;
     margin: 0 auto;
     font-size: 19px;
     text-align: left;
 }
-
+ 
 .intro p {
     margin-bottom: 25px;
 }
-
+ 
 .question {
     color: #f4f6fa;
     font-weight: normal;
 }
-
+ 
+/* Promotiefilm */
+ 
 .video-intro {
     text-align: center;
     color: #e5c17b;
@@ -60,7 +83,7 @@ body {
     margin-top: 40px;
     margin-bottom: 25px;
 }
-
+ 
 .video-container {
     position: relative;
     width: 100%;
@@ -69,7 +92,7 @@ body {
     overflow: hidden;
     box-shadow: 0 12px 40px rgba(0,0,0,0.5);
 }
-
+ 
 .video-container iframe {
     position: absolute;
     top: 0;
@@ -78,39 +101,59 @@ body {
     height: 100%;
     border: none;
 }
-
+ 
+/* Smartphones */
+ 
 @media (max-width: 600px) {
-
+ 
     .container {
         padding: 30px 18px 45px;
     }
-
+ 
+    .book-cover img {
+        max-width: 230px;
+    }
+ 
     .intro {
         font-size: 17px;
     }
-
+ 
     .subtitle {
         font-size: 17px;
     }
-
+ 
     .video-intro {
         font-size: 18px;
     }
 }
-
+ 
 </style>
 </head>
-
+ 
 <body>
-
+ 
 <main class="container">
-
+ 
+<!-- BOEKCOVER -->
+ 
+<div class="book-cover">
+ 
+<img
+    src="Horizon AI² cover – 600 DPI PNG.png"
+    alt="Boekcover Horizon AI² van Patrick Christiaen">
+ 
+</div>
+ 
+<!-- ONDERTITEL -->
+ 
 <div class="subtitle">
 Een roman over wetenschap, technologie en de grenzen van menselijke kennis
 </div>
-
+ 
+<!-- INTRODUCTIETEKST -->
+ 
 <section class="intro">
-
+ 
 <p>
 Wanneer de briljante informaticus Adrian Newley een revolutionair
 systeem ontwikkelt dat uitgroeit tot Horizon AI², lijkt een nieuwe
@@ -119,7 +162,7 @@ doorbraak, brengt wetenschappers, politici, denkers en visionairen
 samen rond één fundamentele vraag:
 <span class="question">hoe ver kan menselijke kennis reiken?</span>
 </p>
-
+ 
 <p>
 Meer dan een roman alleen is <em>Horizon AI²</em> ook een eerbetoon
 aan de natuurwetenschappen en de grote wetenschappelijke denkers
@@ -127,17 +170,21 @@ die ons wereldbeeld hebben gevormd. Het boek wil verwondering
 wekken, nieuwsgierigheid stimuleren en complexe wetenschappelijke
 concepten toegankelijk maken voor een breed publiek.
 </p>
-
+ 
 </section>
-
+ 
+<!-- UITNODIGING -->
+ 
 <div class="video-intro">
 Ontdek de wereld van Horizon AI².<br>
 Bekijk hieronder de korte promotiefilm en maak kennis
 met dit bijzondere boek.
 </div>
-
+ 
+<!-- YOUTUBE-FILMPJE -->
+ 
 <div class="video-container">
-
+ 
 <iframe
     src="https://www.youtube.com/embed/KVX5DF_bq3I?autoplay=0&amp;mute=0&amp;playsinline=1"
     title="Horizon AI² - Promotiefilm"
@@ -145,10 +192,11 @@ met dit bijzondere boek.
     allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
     allowfullscreen>
 </iframe>
-
+ 
 </div>
-
+ 
 </main>
-
+ 
 </body>
 </html>
+Stap 3. De wijzigingen opslaa
