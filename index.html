@@ -1,33 +1,153 @@
 <!DOCTYPE html>
 <html lang="nl">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Horizon AI² - Promotiefilm</title>
+
+<title>Horizon AI² - Patrick Christiaen</title>
 
 <style>
-html, body {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    height: 100%;
-    overflow: hidden;
-    background: black;
+
+* {
+    box-sizing: border-box;
 }
 
-iframe {
-    position: fixed;
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #071426, #102b46);
+    color: #f4f6fa;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 50px 25px 70px;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: clamp(38px, 7vw, 62px);
+    letter-spacing: 4px;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8fcaff;
+    font-size: 20px;
+    font-style: italic;
+    margin-bottom: 45px;
+}
+
+.intro {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 19px;
+    text-align: left;
+}
+
+.intro p {
+    margin-bottom: 25px;
+}
+
+.question {
+    color: #8fcaff;
+    font-weight: bold;
+}
+
+.video-intro {
+    text-align: center;
+    color: #e5c17b;
+    font-size: 20px;
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+}
+
+.video-container iframe {
+    position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
     border: none;
 }
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 30px 18px 45px;
+    }
+
+    .intro {
+        font-size: 17px;
+    }
+
+    .subtitle {
+        font-size: 17px;
+    }
+
+    .video-intro {
+        font-size: 18px;
+    }
+}
+
 </style>
 </head>
 
 <body>
+
+<main class="container">
+
+<h1>HORIZON AI²</h1>
+
+<div class="subtitle">
+Een roman over wetenschap, technologie en de grenzen van menselijke kennis
+</div>
+
+<section class="intro">
+
+<p>
+Wanneer de briljante informaticus Adrian Newley een revolutionair
+systeem ontwikkelt dat uitgroeit tot Horizon AI², lijkt een nieuwe
+toekomst binnen handbereik. Wat begint als een technologische
+doorbraak, brengt wetenschappers, politici, denkers en visionairen
+samen rond één fundamentele vraag:
+<span class="question">hoe ver kan menselijke kennis reiken?</span>
+</p>
+
+<p>
+Meer dan een roman alleen is <em>Horizon AI²</em> ook een eerbetoon
+aan de natuurwetenschappen en de grote wetenschappelijke denkers
+die ons wereldbeeld hebben gevormd. Het boek wil verwondering
+wekken, nieuwsgierigheid stimuleren en complexe wetenschappelijke
+concepten toegankelijk maken voor een breed publiek.
+</p>
+
+</section>
+
+<div class="video-intro">
+Ontdek de wereld van Horizon AI².<br>
+Bekijk hieronder de korte promotiefilm en maak kennis
+met dit bijzondere boek.
+</div>
+
+<div class="video-container">
 
 <iframe
     src="https://www.youtube.com/embed/KVX5DF_bq3I?autoplay=0&amp;mute=0&amp;playsinline=1"
@@ -37,5 +157,4 @@ iframe {
     allowfullscreen>
 </iframe>
 
-</body>
-</html>
+</div>
