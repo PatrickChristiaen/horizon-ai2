@@ -8,6 +8,8 @@
 
 <title>Horizon AI² - Patrick Christiaen</title>
 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
 <style>
 
 * {
@@ -140,7 +142,7 @@ body {
     }
 
     .book-cover img {
-        max-width: 230px;
+        max-width: 100%;
     }
 
     .intro {
@@ -156,6 +158,40 @@ body {
     }
 }
 
+/* Blok 4: Sociale media knoppen */
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    color: #ffffff;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.btn-facebook { background-color: #1877F2; }
+.btn-tiktok { background-color: #000000; border: 1px solid #555; }
+.btn-youtube { background-color: #FF0000; }
+
+    
 </style>
 </head>
 
@@ -168,48 +204,51 @@ body {
 <div class="book-cover">
 
 <img
-    src="omslagfoto.jpg.png"
+    src="Omslagfoto.png"
     alt="Patrick Christiaen - Horizon Ai²: Een roman over wetenschap, technologie en de grenzen van menselijke kennis.">
 
 </div>
 
-<!-- ONDERTITEL -->
+<!-- BLOK 2: OVER HET BOEK -->
 
-<div class="subtitle">
-Een roman over wetenschap, technologie en de grenzen van menselijke kennis
-</div>
+<section class="card">
 
-<!-- INTRODUCTIETEKST -->
+    <h2>Over het boek</h2>
 
-<section class="intro">
+    <div class="subtitle" style="text-align: left; margin-bottom: 25px;">
+        Een roman over wetenschap, technologie en de grenzen van menselijke kennis.
+    </div>
 
-<p>
-Wanneer de briljante informaticus Adrian Newley een revolutionair
-systeem ontwikkelt dat uitgroeit tot Horizon AI², lijkt een nieuwe
-toekomst binnen handbereik. Wat begint als een technologische
-doorbraak, brengt wetenschappers, politici, denkers en visionairen
-samen rond één fundamentele vraag:
-<span class="question">hoe ver kan menselijke kennis reiken?</span>
-</p>
+    <div class="intro">
+        <p>
+            Wanneer de briljante informaticus Adrian Newley een revolutionair
+            systeem ontwikkelt dat uitgroeit tot Horizon AI², lijkt een nieuwe
+            toekomst binnen handbereik. Wat begint als een technologische
+            doorbraak, brengt wetenschappers, politici, denkers en visionairen
+            samen rond één fundamentele vraag:
+            <span class="question">hoe ver kan menselijke kennis reiken?</span>
+        </p>
 
-<p>
-Meer dan een roman alleen is <em>Horizon AI²</em> ook een eerbetoon
-aan de natuurwetenschappen en de grote wetenschappelijke denkers
-die ons wereldbeeld hebben gevormd. Het boek wil verwondering
-wekken, nieuwsgierigheid stimuleren en complexe wetenschappelijke
-concepten toegankelijk maken voor een breed publiek.
-</p>
+        <p>
+            Meer dan een roman alleen is <em>Horizon AI²</em> ook een eerbetoon
+            aan de natuurwetenschappen en de grote wetenschappelijke denkers
+            die ons wereldbeeld hebben gevormd. Het boek wil verwondering
+            wekken, nieuwsgierigheid stimuleren en complexe wetenschappelijke
+            concepten toegankelijk maken voor een breed publiek.
+        </p>
+
+        <div class="availability">
+            Beschikbaar vanaf 1 januari 2027, € 26,99 verzending inbegrepen bij onder meer bol.com.
+        </div>
+    </div>
 
 </section>
 
-<!-- UITNODIGING -->
+<!-- UITNODIGING TRAILER -->
 
 <div class="video-intro">
-Ontdek de wereld van Horizon AI².<br>
-Bekijk hieronder de korte promotiefilm en maak kennis
-met dit bijzondere boek.
+    Bekijk de trailer van Horizon AI²
 </div>
-
 <!-- YOUTUBE-FILMPJE -->
 
 <div class="video-container">
@@ -224,6 +263,46 @@ met dit bijzondere boek.
 
 </div>
 
+<!-- BLOK 3: OVER DE AUTEUR -->
+
+<section class="card" style="margin-top: 45px;">
+
+    <h2>Over de auteur</h2>
+
+    <div class="intro">
+        <p>
+            Patrick Christiaen (1972) combineert een achtergrond in informatica en rechten met een
+            brede interesse in wetenschap, geschiedenis en maatschappelijke evoluties. Met Horizon
+            AI² schrijft hij een structureel vernieuwende roman waarin artificiële intelligentie,
+            menselijke verantwoordelijkheid en technologische vooruitgang centraal staan. Achter
+            het verhaal schuilt een doordachte architectuur die de lezer uitnodigt om niet alleen de
+            gebeurtenissen te volgen, maar ook de grotere vragen erachter te ontdekken.
+        </p>
+    </div>
+
+</section>
+
+<!-- BLOK 4: SOCIALE MEDIA -->
+
+<section class="card" style="text-align: center;">
+
+    <h2>Volg het boek Horizon_AI² ook op</h2>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/profile.php?id=61597788419828" target="_blank" rel="noopener noreferrer" class="social-btn btn-facebook">
+            <i class="fab fa-facebook-f"></i> Facebook
+        </a>
+        <a href="https://tiktok.com/@horizon_ai2" target="_blank" rel="noopener noreferrer" class="social-btn btn-tiktok">
+            <i class="fab fa-tiktok"></i> TikTok
+        </a>
+        <a href="https://youtu.be/KVX5DF_bq3I" target="_blank" rel="noopener noreferrer" class="social-btn btn-youtube">
+            <i class="fab fa-youtube"></i> YouTube
+        </a>
+    </div>
+
+</section>
+
+    
 </main>
 
 </body>
